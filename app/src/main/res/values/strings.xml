@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">IMC</string>
+    <string name="contentDescriptionTituloFormTeste">Título do formulário de teste</string>
+    <string name="labelTituloFormTeste">Cálculo de IMC</string>
+    <string name="labelNome">Nome</string>
+    <string name="contentDescriptionPeso">Digite seu peso em kg</string>
+    <string name="labelPeso">Peso (kg)</string>
+    <string name="contentDescriptionAltura">Digite sua altura em cm</string>
+    <string name="labelAltura">Altura (cm)</string>
+    <string name="labelCalcularPercentual">Calcular IMC</string>
+    <string name="labelResultadoPercentualGordura">Resultado do IMC</string>
+    <string name="contentDescriptionResultadosTestePercentualGordura">Descrição do resultado</string>
+    <string name="labelTextTitleResultTestPercentualGordura">Seu Resultado</string>
+    <string name="labelTextViewHeaderDensidadeCorporal">Classificação:</string>
+    <string name="labelBotaoVoltar">Voltar</string>
+</resources>
